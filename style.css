@@ -65,3 +65,21 @@ main {
         
     }
 }
+
+@media ( max-width: 1200px) {
+    main {
+        flex-direction: column;
+    }
+    #termekek {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+@media (max-width:768px)
+{   main {
+    flex-direction: column;
+}
+    #termekek {
+        grid-template-columns: 1fr;
+    }
+}
